@@ -1,0 +1,1 @@
+This is where the Resources chapter should go. 
