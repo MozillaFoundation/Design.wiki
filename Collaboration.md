@@ -1,8 +1,10 @@
-## Getting a Designer for your Project 
+## Getting a Design Lead for your Project 
 You can read about the process for getting a designer on your project [here](https://github.com/MozillaFoundation/Mofo-Design-Handbook/wiki/Process), however there are some things to consider before engaging a member of the design team. Things to think about include:
-* Do I have a design opportunity or problem identified? 
+* Do I have a design opportunity or problem identified? ([Here's a Webmaker activity](https://jess.makes.org/thimble/LTE2OTY1MzA0MzI=/firestarter) to help you define that)
 * Who is the audience for the project that I am working on?
 * What might be the best format for the deliverable that I am interested in building?
+
+
 
 ## Asking for Help 
 
