@@ -36,4 +36,4 @@ While simultaneously figuring out who to ask for help and where the best place t
 [Here is a Webmaker activity](https://jess.makes.org/thimble/MTEzMjMzMTI2NA==/actionable-feedback) on Actionable Feedback
 
 ## All work is Remixable
-Having a collaborative soul means liberating all designs so that they staff and community alike can easily contribute to it's development or creation. With this in mind, all work that we create is openly licensed through a [Creative Commons license](https://www.mozilla.org/en-US/foundation/licensing/website-content/).
+Having a collaborative soul means liberating all designs so that staff and community alike can easily contribute to it's development or creation. With this in mind, all work that we create is openly licensed through a [Creative Commons license](https://www.mozilla.org/en-US/foundation/licensing/website-content/).
