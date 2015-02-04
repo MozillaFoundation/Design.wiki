@@ -5,8 +5,14 @@ You can read about the process for getting a designer on your project [here](htt
 * What might be the best format for the deliverable that I am interested in building?
 
 
-
 ## Asking for Help 
+Requesting design assistance doesn't need to be a daunting task. 
+Here are a few places to ask for design help:
+* IRC - we hang out on the #mofodesign channel
+* Mailing List - you can join the Google Group [here]
+* Monthly Community call - coming soon 
+* Github - you can always tag designers on issues 
+
 
 ## Giving and Receiving Actionable Feedback 
 
