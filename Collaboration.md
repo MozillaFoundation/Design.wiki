@@ -18,10 +18,16 @@ Here are a few places to ask for design help:
 While simultaneously figuring out who to ask for help and where the best place to contact them might be, you should also consider _how_ you are asking in order to get effective feedback. Here are some general rules of thumb:
 
 ### When asking for feedback
+* Identify the problem that you are trying to solve
+* Communicate the kind of feedback that you would like to receive - the more specific the better
+* Decide if you want asynchronous or real time feedback 
+* Prepare your work for review in an easily accessible format: ie - slides, redpen, google doc, etherpad etc.
+* Show only what you need to show - curate your ideas and visuals 
 
 ### When giving feedback
-
-
+* Ask clarifying questions 
+* Respond with instructive words - "cute, good, bad" are less constructive than "too saturated or "mis-aligned"
+* Be specific as possible with your answers, discuss the big and small picture
 
 [Here is a Webmaker activity](https://jess.makes.org/thimble/MTEzMjMzMTI2NA==/actionable-feedback) on Actionable Feedback
 
