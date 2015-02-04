@@ -1,9 +1,9 @@
-*Getting a Designer for your Project 
+## Getting a Designer for your Project 
 
-*Asking for Help 
+## Asking for Help 
 
-*Giving and Receiving Actionable Feedback 
+## Giving and Receiving Actionable Feedback 
 
-*All work is Remixable (something about Copyright/Terms of Use)
+## All work is Remixable (something about Copyright/Terms of Use)
 
 
