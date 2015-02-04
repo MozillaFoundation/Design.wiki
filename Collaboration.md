@@ -15,7 +15,13 @@ Here are a few places to ask for design help:
 
 
 ## Giving and Receiving Actionable Feedback 
-While simultaneously figuring out who to ask for help and where the best place to contact them might be, you should also consider _how_ you are asking in order to get effective feedback. 
+While simultaneously figuring out who to ask for help and where the best place to contact them might be, you should also consider _how_ you are asking in order to get effective feedback. Here are some general rules of thumb:
+
+### When asking for feedback
+
+### When giving feedback
+
+
 
 [Here is a Webmaker activity](https://jess.makes.org/thimble/MTEzMjMzMTI2NA==/actionable-feedback) on Actionable Feedback
 
