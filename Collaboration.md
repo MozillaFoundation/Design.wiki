@@ -3,7 +3,14 @@ At Mozilla, we are committed to an Open Design practice. This means that every p
 ## Collaborating 
 
 Figuring out how to collaborate with a designer is a bit like figuring out how to dance with a new partner. You need to understand what you are bringing to the dance floor in order to decipher what you are able to give and receive from your partner. Imagine that a designer had a personals ad for collaboration, it might read like this:
- 
+
+> Me: I am a designer who likes to tinker and experiment. My ideas are often big, dreamy and impossible to implement - but I know that. I like to throw out an outrageous idea and see where it has resonance and with whom. I create projects that help users to transform into makers through meaningful learning experience design. Brainstorming, researching and user testing are my jam. I like to start a project when it's confusing and messy and has too many stakeholders and work with humans to identify how to shape it into a meaningful concept that will have impact in the world, and make real users smile. I wear my emotions on my sleeve and in my mockups, but value feedback and criticism. I am looking for a collaborator to co-create and transform my design dreams into a reality. 
+
+>     Likes: doodling, design briefs and hot chocolate
+
+>     Dislikes: thinking too long without making something  
+
+
 
 ## Getting a Design Lead for your Project 
 You can read about the process for getting a designer on your project [here](https://github.com/MozillaFoundation/Mofo-Design-Handbook/wiki/Process), however there are some things to consider before engaging a member of the design team. Things to think about include:
