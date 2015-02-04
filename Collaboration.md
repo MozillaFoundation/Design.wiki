@@ -2,6 +2,9 @@ At Mozilla, we are committed to an Open Design practice. This means that every p
 
 ## Collaborating 
 
+Figuring out how to collaborate with a designer is a bit like figuring out how to dance with a new partner. You need to understand what you are bringing to the dance floor in order to decipher what you are able to give and receive from your partner. Imagine that a designer had a personals ad for collaboration, it might read like this:
+ 
+
 ## Getting a Design Lead for your Project 
 You can read about the process for getting a designer on your project [here](https://github.com/MozillaFoundation/Mofo-Design-Handbook/wiki/Process), however there are some things to consider before engaging a member of the design team. Things to think about include:
 * Do I have a design opportunity or problem identified? ([Here's a Webmaker activity](https://jess.makes.org/thimble/LTE2OTY1MzA0MzI=/firestarter) to help you define that)
