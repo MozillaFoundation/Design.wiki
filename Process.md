@@ -52,7 +52,7 @@ Research is an essential component to good design. We talk to users often to tru
 
 ## Benchmarks
 
-We research benchmarks and precedents to make our work efficient and effective. _Don't rebuild the wheel. Stand on the shoulders of giants!_ We carve our own path, but do it informed by the state of the art. We share screenshots in Google Slides (https://drive.google.com/open?id=1YkUNcI-Qx3Z_BOBubPf6iRaRNGfvM6EK7gtwcx1F_tI) or on via Pinterest ([example](https://www.pinterest.com/lovegushwa/webmaker-benchmarks/)). 
+We research benchmarks and precedents to make our work efficient and effective. _Don't rebuild the wheel. Stand on the shoulders of giants!_ We carve our own path, but do it informed by the state of the art. We share screenshots in [Google Slides](https://drive.google.com/open?id=1YkUNcI-Qx3Z_BOBubPf6iRaRNGfvM6EK7gtwcx1F_tI) or on via Pinterest ([example](https://www.pinterest.com/lovegushwa/webmaker-benchmarks/)). 
 
 [More info](https://github.com/MozillaFoundation/Design/wiki/zAppendix-::--Benchmarks)
 
