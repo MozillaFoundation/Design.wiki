@@ -116,10 +116,23 @@ In a Webmaker Heartbeat, each top priority project (P1) will have a someone assi
 
 Good design leads to great products when assets are given to engineers with clear notes on implementation. It's a big task to translate mockups into code that works across browsers and devices. 
  - We involve the engineer early and often so that our ideas don't lead to surprising blockers during implementation. 
- - We make their job easier by sharing files and notes in an organized manner. We often use *Dropbox*, *Github*, and *Redpen* for this task, though none of these tools are perfect for the job. 
- - Our Mockups include highly visible notes on them. 
+ - We make their job easier by sharing files in Google Drive linked in Github (source, final artwork, logos, fonts, etc). 
+ - We share mockups or comps in Github that include highly visible notes that cover: 
+  - responsive behavior
+  - gestures
+  - interactions
+  - animations
+  - states (hover, active, loading, error, ...)
+  - details (font-size, margins, etc)
  - Our comments in Github include lists with checkboxes for important details. 
  - We do not rely on Redpen comments, email, IRC, or other channels to communicate nitty-gritty details to an engineer.
+ - We flag our designs for tech review with a Github label
+
+Engineers should continue the conversation. They
+ - flag staged builds for design review
+ - flag designers when tech limitations emerge during a build so we can redesign to achieve highest quality within limitations
+ - share UX ideas for discussion
+
 
 
 ## Assets  
