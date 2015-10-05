@@ -140,69 +140,7 @@ Engineers should continue the conversation. They
 Some projects yield assets that will be useful in future projects. We currently collect these on [Google Drive](https://drive.google.com/folderview?id=0B_rbDAen9prkS0N4MXRqaGo4bEE&usp=sharing). This collection should include perennial items like logos, fonts, and icons. These files should be prepared for reuse by others. This repository should not collect clutter that might never be used by the team again. 
 
 ### Naming conventions
-
-Template Folder structure: (additional details are in parentheses to outline how this works)
-	Assets
-		Content
-		Fonts
-		Visual-Assets
-			illustration
-			images
-			…
-	Deliverables
-		Deliverable_1
-			PROOF
-			EXPORT
-	Research
-	zArchive
-
-
-
-Source files: (files we create and share inside the studio)
-
-Webmaker_Discovery-UI_01.sketch
-
-Bucket_The-thing_Version
-	
-Bucket:	The work category, Webmaker, Teach etc.
-	The-thing:	What the file is, UI, Wireframe, Advert etc.
-	Version:	01, 02 … and so on. 
-	
-	
-And for final files
-
-Webmaker_Discovery-UI_FINAL.sketch
-
-
-
-Sharable files: (files we share with people outside the studio)
-	
-	Digital Production 
-	(primarily for in-house developers, use @2x size convention for )
-	webmaker_discovery_icon-name.png	
-webmaker_discovery_icon-name@2x.png
-
-
-
-Print Production 
-(primarily for external print vendors, include Mozilla, The-thing, dimensions, 
-and any necessary descriptors that help the vendor parse multiple files.)
-		Mozilla_Chicago-Report_20x15cm_COVER.pdf
-		Mozilla_Chicago-Report_20x15cm_INSIDE-PAGES.pdf
-		Mozilla_Webmaker_Vinyl-banner_1.8x6m_MAIN-STAGE.eps
-		
-Logo & icon files 
-(for internal and external sharing, keep it simple, describe any attributes like color, opacity, or special use.)
-		webmaker-logo@2x.png
-		webmaker-logo.svg
-		webmaker-logo.eps
-webmaker-logo_trasparent-white.png
-webmaker-logo_b&w.eps
-webmaker-icon.svg
-
-
-
-
+How to name shared files is outlined in detail here: https://docs.google.com/document/d/1AZ_TrLkdWVnRT_fAxW-kFT3o2tDgMlg_f65AKKcrtJY/edit
 
 ## Contribute
 
