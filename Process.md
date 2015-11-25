@@ -54,7 +54,26 @@ Research is an essential component to good design. We talk to users often to tru
 
 We research benchmarks and precedents to make our work efficient and effective. _Don't rebuild the wheel. Stand on the shoulders of giants!_ We carve our own path, but do it informed by the state of the art. We share screenshots in Google Slides ([example](https://drive.google.com/open?id=1YkUNcI-Qx3Z_BOBubPf6iRaRNGfvM6EK7gtwcx1F_tI)) or on Pinterest ([example](https://www.pinterest.com/lovegushwa/webmaker-benchmarks/)). 
 
-More info: [Make your benchmarks good](https://github.com/MozillaFoundation/Design/wiki/zAppendix-::--Benchmarks)
+## Benchmarking Methods
+
+Choose whatever method works for you to capture appropriate benchmarks. It is important to annotate what's special about each benchmark. What issues does it raise? What should we be paying attention to? What should we ignore?
+
+Most importantly, **be sure to upload screenshots and insights to the Benchmarks bug** or link to the appropriate place where benchmarks have been captured and annotated.
+
+### A) Pinterest
+Repin or upload assets as you find to a new board on Pinterest. The pro to this method is being able to reuse benchmarks across projects and build on assets others have already created. You can also capture design inspiration that isn't solely related to benchmarks. The con is the limited flexibility of the Pinterest format and that the effort is not as focused or contained.
+*  Example: https://www.pinterest.com/lovegushwa/webmaker-benchmarks/
+
+### B) Google Presentation
+Capture screenshots and annotations via a google presentation. The pro is the amount of flexibility and conversation that can be around elements. The con is the closed nature of the pres and that the doc needs to be made open in order for anyone to be able to see it.
+*  Example: https://docs.google.com/presentation/d/1bvMpfcuE5EdIk5MIZE5wJNCYYOiIDxyC1IVmB3ZO5mw/edit#slide=id.g63a9d7045_05
+
+----
+
+### Benchmarking checklist: ###
+- [ ] Identify appropriate sites (or themes) to benchmark
+- [ ] Identify which method you'll be using (Pinterest, Google Presentations, or Other) and be sure to link your benchmark documents on the bug
+- [ ] Write up or annotate what's interesting about each benchmark 
 
 ## Prototypes
 
