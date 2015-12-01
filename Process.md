@@ -1,6 +1,6 @@
 # Process
 
-Webmaker design is process oriented. We create living documents and tools that respond to the needs of our users at the present moment in time. Our process aligns with the Webmaker team Heartbeats. Refer to *build.webmaker.org* for top, short-term priorities and longterm plans. 
+Design at the Mozilla Foundation is process oriented. We create living documents and tools that respond to the needs of our users at the present moment in time. Our process aligns with the wider Foundation team Heartbeats. Refer to *build.webmaker.org* for top, short-term priorities and longterm plans. 
 
 #### Non-linear
 
@@ -21,7 +21,7 @@ Credit: The first four principles are lifted from the [U.S. Digital Services Pla
 
 ## Problems
 
-Webmaker design begins with a problem, almost always one for users. The problem should be clearly defined _before_ any work begins so that we can develop a hypothesis for a solution and use our work to it. Big problems should be broken into smaller problems so that we can iterate more easily toward the solutions.  
+Design begins with a problem, almost always one for users. The problem should be clearly defined _before_ any work begins so that we can develop a hypothesis for a solution and use our work to it. Big problems should be broken into smaller problems so that we can iterate more easily toward the solutions.  
 
 
 ## Kickoff
@@ -77,7 +77,7 @@ Capture screenshots and annotations via a google presentation. The pro is the am
 
 ## Prototypes
 
-Ideas are often best expressed as prototypes. Prototypes allow us to examine an idea to see where it succeeds and where it breaks. Prototypes should be iterative, and only include the level of fidelity required to test the idea. Paper prototypes often reveal problems with less pain than prototypes built with perfect pixels and code. Lo-fi prototypes can easily be made click-able and tap-able with tools like [popapp.in](http://popapp.in) and [marvelapp.com](http://marvelapp.com). In later iteration, high fidelity, pixel-perfect mockups are a chance to test whether the original idea is expressed in alignment with Webmaker's voice and brand before we move to production.
+Ideas are often best expressed as prototypes. Prototypes allow us to examine an idea to see where it succeeds and where it breaks. Prototypes should be iterative, and only include the level of fidelity required to test the idea. Paper prototypes often reveal problems with less pain than prototypes built with perfect pixels and code. Lo-fi prototypes can easily be made click-able and tap-able with tools like [popapp.in](http://popapp.in) and [marvelapp.com](http://marvelapp.com). In later iteration, high fidelity, pixel-perfect mockups are a chance to test whether the original idea is expressed in alignment with the main project's voice and brand before we move to production.
 
 
 ## UX, UI, IxD
@@ -128,7 +128,7 @@ On our team, we look to each other to provide perspective on our work, to make s
 
 ## Design QA (Quality Assurance)
 
-In a Webmaker Heartbeat, each top priority project (P1) will have a someone assigned to QA. This person decides whether work is ready to be shipped or not. If Design Review is timely and thorough, Design QA will likely focus on the implementation of the design by the engineer. 
+In a Heartbeat, each top priority project (P1) will have a someone assigned to QA. This person decides whether work is ready to be shipped or not. If Design Review is timely and thorough, Design QA will likely focus on the implementation of the design by the engineer. 
 
 
 ## Hand-off
