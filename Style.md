@@ -1,1 +1,0 @@
-This is where the Style Chapter will go
