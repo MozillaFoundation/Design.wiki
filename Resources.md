@@ -1,1 +1,1 @@
-This is where the Resources chapter should go. 
+Find many design resources at [https://build.mozillafoundation.org/design](https://build.mozillafoundation.org/design)
