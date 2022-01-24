@@ -1,1 +1,0 @@
-Find many design resources at [https://build.mozillafoundation.org/design](https://build.mozillafoundation.org/design)
