@@ -1,5 +1,3 @@
-# Process
-
 Design at the Mozilla Foundation is process oriented. We create living documents and tools that respond to the needs of our users at the present moment in time. We follow agile processes and use Airtable, Github and Zenhub to organize our work. Key elements of the process are outlined below. While this is not a fixed, linear process, all projects should touch on the elements below. Iteration allows us to circle through them.
 
 Each stage of our process supports the following goals: 
