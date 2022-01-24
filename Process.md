@@ -1,13 +1,6 @@
 # Process
 
-Design at the Mozilla Foundation is process oriented. We create living documents and tools that respond to the needs of our users at the present moment in time. Our process aligns with the wider Foundation team Heartbeats. Refer to *build.webmaker.org* for top, short-term priorities and longterm plans. 
-
-#### Non-linear
-
-Key elements of the process are outlined below. While this is not a fixed, linear process, all projects should touch on the elements below. Iteration allows us to circle through them and, in the [inspiring words](https://www.youtube.com/watch?v=zGmfiKowrYU) of Kang, "move forward, not backward; upward, not forward; always twirling, twirling, twirling towards ~~freedom~~" a free and open web.
-
-
-## Start
+Design at the Mozilla Foundation is process oriented. We create living documents and tools that respond to the needs of our users at the present moment in time. We follow agile processes and use Airtable, Github and Zenhub to organize our work. Key elements of the process are outlined below. While this is not a fixed, linear process, all projects should touch on the elements below. Iteration allows us to circle through them.
 
 Each stage of our process supports the following goals: 
  - Understand what people need
@@ -19,148 +12,121 @@ Each stage of our process supports the following goals:
 Credit: The first four principles are lifted from the [U.S. Digital Services Playbook](https://playbook.cio.gov/). 
 
 
-## Problems
+## Stakeholder Interview & Project Brief
 
-Design begins with a problem, almost always one for users. The problem should be clearly defined _before_ any work begins so that we can develop a hypothesis for a solution and use our work to it. Big problems should be broken into smaller problems so that we can iterate more easily toward the solutions.  
+Design begins with a problem. The problem should be clearly defined before any work begins so that we can develop a hypothesis for a solution. Big problems should be broken into smaller problems so that we can iterate more easily toward the solutions.
 
+We squeeze as much insight as possible from the engineers and stakeholders to set ourselves up for success.
 
-## Kickoff
+**Goals:** Define the problem, audience, key stakeholders, goals, metrics, timeline, scope, and deliverables.
 
-Our heartbeats begin with a kickoff. This is our best chance to define the scope of the project and gather its parameters. By the end of this meeting, we should be able to articulate the problem and the types of solutions that might be suitable. 
+**Process:** For features relevant to the entire org, a TypeForm survey can be shared and followed by more in depth interviews with key stakeholders. Once we have a sense of the problem we will create a brief which must be signed off on by all stakeholders, design, and engineering.
 
-_Are there existing theories on what might solve the problem?_ Find out. _Are there technical challenges that might limit your design? Does the scope feel too large or the problem too vague?_ Push back. _Are there people outside of the team you might consult for inspiration?_ 
-
-We squeeze as much insight as possible from the engineers and stakeholders to set ourselves up for success.  
-
-
-## Iterate
-
-Our design process is iterative. We iterate as we move form idea to production. We continue to iterate afterward, as the things we make prove to work well (or not) with users.
+**Possible tools:** Airtable, TypeForm, Google docs, Email, Slack, & Zoom, Github
 
 
-## Ideation
+## Landscape Analysis & Benchmarking
 
-Solving a problem begins with ideation. Ideation usually happens best with low-fidelity sketches. Fat markers help us avoid the impulse to be fiddly. Ideation is often successful when we bounce between working with a group and working quietly alone. 
+Are there existing theories on what might solve the problem? Find out. Are there technical challenges that might limit the design? Does the scope feel too large or the problem too vague? Push back. Are there people outside of the team you might consult for inspiration? 
 
-Time spent on ideas is a _luxury_ and a _necessity_. We carve out space for it accordingly.  
+We research benchmarks and precedents to make our work efficient and effective. Don't rebuild the wheel. We carve our own path, but do it informed by the state of the art. 
 
+Examples could range from entire website layouts, to specific functionality, UI animations, to icons or visual concepts. 
 
-## Talk to users
+**Goals:** Examples of how others have solved similar problems. Highlighting why the benchmark worked and assessing if it could help solve our problem.
 
-Research is an essential component to good design. We talk to users often to truly understand their problems. We talk to users outside formal user testing (described below) to gather unexpected insight.
+**Process:** Gather and curate examples from across design, engineering, and stakeholders. Share for feedback and input. 
 
+**Possible tools:** Google Slides, Pinterest, Figma
 
-## Benchmarks
+## Concepting, Brainstorming, Ideating, & Check-ins
 
-We research benchmarks and precedents to make our work efficient and effective. _Don't rebuild the wheel. Stand on the shoulders of giants!_ We carve our own path, but do it informed by the state of the art. We share screenshots in Google Slides ([example](https://drive.google.com/open?id=1YkUNcI-Qx3Z_BOBubPf6iRaRNGfvM6EK7gtwcx1F_tI)) or on Pinterest ([example](https://www.pinterest.com/lovegushwa/webmaker-benchmarks/)). 
+Solving a problem begins with ideation. Ideation usually happens best with low-fidelity sketches. Ideation is often successful when we bounce between working with a group and working quietly alone. Time spent on ideas is a luxury and a necessity. We carve out space for it accordingly.
 
-### Benchmarking Methods
+**Goals:** An agreed upon approach/concept to solve the problem. 
 
-Choose whatever method works for you to capture appropriate benchmarks. It is important to annotate what's special about each benchmark. What issues does it raise? What should we be paying attention to? What should we ignore?
+**Process:** Create multiple solutions that solve the problem in different ways. Check-in with stakeholders, users, and devs to make sure ideas are shared, expectations are met, and the best solutions to the problem are being explored. 
 
-Most importantly, **be sure to upload screenshots and insights to the Benchmarks bug** or link to the appropriate place where benchmarks have been captured and annotated.
+**Possible tools:** Paper & pencil, Google slides, Miro, Figma, Redpen
 
-#### A) Pinterest
-Repin or upload assets as you find to a new board on Pinterest. The pro to this method is being able to reuse benchmarks across projects and build on assets others have already created. You can also capture design inspiration that isn't solely related to benchmarks. The con is the limited flexibility of the Pinterest format and that the effort is not as focused or contained.
-*  Example: https://www.pinterest.com/lovegushwa/webmaker-benchmarks/
+## Wireframes, Design Comps/Mockups, & Prototypes
+User Experience, User Interface, Interaction Design (UX, UI, IxD)
+Design will cycle from idea, to UX, to UI and IxD prototype. These categories are interdependent and often overlap. 
 
-#### B) Google Presentation
-Capture screenshots and annotations via a google presentation. The pro is the amount of flexibility and conversation that can be around elements. The con is the closed nature of the pres and that the doc needs to be made open in order for anyone to be able to see it.
-*  Example: https://docs.google.com/presentation/d/1bvMpfcuE5EdIk5MIZE5wJNCYYOiIDxyC1IVmB3ZO5mw/edit#slide=id.g63a9d7045_05
+Ideas are often best expressed as prototypes, or clickable mockups that don’t require code (usually made in Figma). Prototypes allow us to examine and feel out an idea to see where it succeeds and where it breaks. Prototypes should be iterative, and only include the level of fidelity required to test the idea. 
 
-----
+In later iterations, high fidelity, pixel-perfect mockups are a chance to test whether the original idea is expressed in alignment with the main project's voice and brand before we move to production.
 
-#### Benchmarking checklist: ###
-- [ ] Identify appropriate sites (or themes) to benchmark
-- [ ] Identify which method you'll be using (Pinterest, Google Presentations, or Other) and be sure to link your benchmark documents on the bug
-- [ ] Write up or annotate what's interesting about each benchmark 
+Content and design should work together to iterate and shape the post effective flow.
 
-## Prototypes
+**Goals:** Agreed upon approach to hi-fidelity mockups.
 
-Ideas are often best expressed as prototypes. Prototypes allow us to examine an idea to see where it succeeds and where it breaks. Prototypes should be iterative, and only include the level of fidelity required to test the idea. Paper prototypes often reveal problems with less pain than prototypes built with perfect pixels and code. Lo-fi prototypes can easily be made click-able and tap-able with tools like [popapp.in](http://popapp.in) and [marvelapp.com](http://marvelapp.com). In later iteration, high fidelity, pixel-perfect mockups are a chance to test whether the original idea is expressed in alignment with the main project's voice and brand before we move to production.
+**Process:** Create multiple wireframes/prototypes that show different solutions. Advance the selected direction to hi-fidelity mock-ups. Share, gather feedback, and iterate based on feedback from design, engineering, and stakeholders.
 
+**Possible tools:** Figma, InVision, Redpen
 
-## UX, UI, IxD
+## User Research & Testing
 
-_User Experience, User Interface, Interaction Design_
+Time permitting, we can test the designs with real users by defining the goals of the test, writing a script, running the test, and compiling a summary report of the test. Testing can be done before designing to understand the problem and pain points, in the middle of designing to validate multiple solutions, or after completion to gauge impact. Tests can be difficult, but their value is immeasurable. 
 
-Prototypes often cycle from idea, through UX, to UI and IxD. These categories are interdependent and often overlap. Prototypes often work best when they don't try to tackle everything at once, but they shouldn't create artificial borders between these attributes of a product.
+Quantitative tests are great at revealing whether or not something works. We use Google Analytics to understand our visitors and their behavior, and to identify parts of their experience that are broken or hugely successful. This is important because patterns that align with our assumption can accidentally lead to conclusions that are simply not true. Analysis can remove coincidence and noise.
 
+Qualitative tests are great at revealing why something does or doesn't work. We run these tests with a small pool of individuals between iterations to watch them in action and hear their observations. These tests can be done in person or remotely on Usertesting.com. We test with people in our community and outside of it.
 
-## User tests
+Other Tests: A/B test, click tests, surveys and many other methods can also help test a theory. Choose the right test for the job.
 
-Tests can be difficult, but their value is immeasurable. 
+**Possible tools:** In person, Google Analytics, usertesting.com 
 
-### Quantitative Tests
+## Gathering Feedback
 
-Quantitative tests are great at revealing whether or not something works. We use [Google Analytics](http://www.google.com/analytics/) to understand our visitors and their behavior, and to identify parts of their experience that are broken or hugely successfully. These are *descriptive* metrics. Funnels track users through a flow and are more *diagnostic*.  [Optimizely](https://www.optimizely.com/) allows us to run diagnostic A/B tests. These are particularly useful for testing small adjustments because they can yield rock-solid statistics on the results that indicate the significance and confidence of the numbers. This is important because patterns that align with our assumption can accidentally lead to conclusions that are simply not true. Analysis can remove coincidence and noise. 
+**Get feedback:** Designers should not work in a bubble. We gather feedback early and often to gain insight on your design. We enable the best feedback by clearly framing our prototypes. What problem are we trying to solve? What research have we considered? What's the scope of the project? What's the status of your iteration? We answer these questions to help avoid uninformed and inefficient feedback. Show your process to demonstrate things you have considered, but found to be ineffective.
 
-### Qualitative Tests
-
-Qualitative tests are great at revealing _why_ something doesn't work. We run these tests with a small pool of individuals (3-5 often work well) between iterations to watch them in action and hear their observations. These tests can be done in person or remotely on [Usertesting.com](http://Usertesting.com). We test with people in our community and outside of it, conscience of how the participants' relationship to our work impacts their perspective. 
-
-### Other Tests
-
-Click tests, surveys, product stubs and many other methods can also help test a theory. Choose the right test for the job. 
-
-User testing is an art that requires practice. At first, they often reveal more about the test itself than the thing you're testing. Persist! It gets better. 
-
-
-## Feedback
-
-**Get feedback**: Designers should not work in a bubble. We gather feedback early and often to gain insight on your design. We enable the best feedback by clearly framing our prototypes. 
-
-> _What problem are we trying to solve? What research have we considered? What's the scope of the project? What's the status of your iteration?_ 
-
-We answer these questions to help avoid uninformed and inefficient feedback. Show your process to demonstrate things you have considered, but found to be ineffective. 
-
-**Give feedback**: Designers should not work in a bubble. We give feedback on each other's work to support everyone's projects and develop our own skills. 
- - We are kind, but not shy about giving negative, constructive feedback.
- - We are timely and informed of the context so we do not disrupt the process.  
- - We are mindful to distinguish our personal taste from our evaluation of quality. 
- - We recognize the importance of sharing positive feedback to identify the often elusive qualities that make a design good. 
-
+**Give feedback:** We give feedback on each other's work to support everyone's projects and develop our own skills.
+* We are kind, but not shy about giving negative, constructive feedback.
+* We are timely and informed of the context so we do not disrupt the process.
+* We are mindful to distinguish our personal taste from our evaluation of quality.
+* We recognize the importance of sharing positive feedback to identify the often elusive qualities that make a design good.
 
 ## Design Review
+On our team, we look to each other to provide perspective on our work, to make sure we stay aligned with the principles. This is formal feedback. Is our work accessible? Does it support our brand? We review each other's work during weekly critiques, in Slack, in project meetings, in Redpen, and in Github issues. We request feedback early and often. In Github, @mention someone to formally request a review. Sometimes, we receive a deluge of feedback from people across the organization and beyond. We must accept and filter the feedback to maintain quality and coherence.
 
-On our team, we look to each other to provide perspective on our work, to make sure we stay aligned with the principles outlined in this handbook. This is formal feedback. _Is our work accessible? Does it support our brand?_ We review each other's work during weekly critiques, in [Redpen](http://redpen.io), and in [Github](http://github.com) issues. We request feedback early and often. In Github, @mention someone to formally request a review. Sometimes, we receive a deluge of feedback from people across the organization and beyond. We must accept _and filter_ the feedback to maintain quality and coherence. 
+## Development 
+Good design leads to great products when engineers are involved throughout the lifecycle of the project. They are in the loop and have opportunities to give their input and feedback from the very beginning of the project. We communicate in “principles not pixels.”
 
+Engineers are looped in via kick-off meetings, check-ins with stakeholders, progress shared in Slack and Githubs tickets. As design wraps up and dev begins, a “design to dev” handoff meeting must occur. During this meeting, designers will walk through the details of the designs, devs will list the tasks, devs will open GitHub tickets for the tasks. Tasks will be assigned and estimated during their sprint planning rituals.  
 
-## Design QA (Quality Assurance)
+Elements to consider:
+* We involve the engineer early and often so that our ideas don't lead to surprising blockers during implementation.
+* We make their job easier by sharing files in Google Drive linked in Github (source, final artwork, logos, fonts, etc).
+* We share mockups or comps in Github that include highly visible notes that cover: responsive behavior, gestures, interactions, animations, states (hover, active, loading, error, ...), details (font-size, margins, etc)
+* Our comments in Github include lists with checkboxes for important details.
+* We do not rely on Redpen comments, email, slack, or other channels to communicate nitty-gritty details to an engineer.
+* We flag our designs for tech review with a Github label 
+* Engineers should continue the conversation. They flag staged builds for design review and flag designers when tech limitations emerge during a build so we can redesign to achieve highest quality within limitations share UX ideas for discussion
 
-In a Heartbeat, each top priority project (P1) will have a someone assigned to QA. This person decides whether work is ready to be shipped or not. If Design Review is timely and thorough, Design QA will likely focus on the implementation of the design by the engineer. 
+## Design Quality Assurance
 
+A designer must approve all Pull Requests in Github from engineers when the code affects the front-end. Design will also review updates on our staging site and then also on the production site. The designer or engineer will open a Github ticket if any updates are needed. For larger projects, a “bug bash” might be warranted where all designers, developers, and stakeholders collectively QA the site at once and document and triage any issues. 
 
-## Hand-off
+## Asset Management
 
-Good design leads to great products when assets are given to engineers with clear notes on implementation. It's a big task to translate mockups into code that works across browsers and devices. 
- - We involve the engineer early and often so that our ideas don't lead to surprising blockers during implementation. 
- - We make their job easier by sharing files in Google Drive linked in Github (source, final artwork, logos, fonts, etc). 
- - We share mockups or comps in Github that include highly visible notes that cover: 
-  - responsive behavior
-  - gestures
-  - interactions
-  - animations
-  - states (hover, active, loading, error, ...)
-  - details (font-size, margins, etc)
- - Our comments in Github include lists with checkboxes for important details. 
- - We do not rely on Redpen comments, email, IRC, or other channels to communicate nitty-gritty details to an engineer.
- - We flag our designs for tech review with a Github label
+Some projects yield assets that will be useful in future projects. We collect these on Google Drive. These files should be prepared for reuse by others. 
 
-Engineers should continue the conversation. They
- - flag staged builds for design review
- - flag designers when tech limitations emerge during a build so we can redesign to achieve highest quality within limitations
- - share UX ideas for discussion
+## Share Out & Retrospective
 
+We hold retro with design and engineering at the end of every two-week sprint; however, larger projects warrant a project-specific retro. 
 
+A share out from all parties involved, including but not limited to: product lead, design, engineering, content, marketing, social, email and email. Followed by the actual retro.
 
-## Assets  
+In the spirit of always iterating and improving, retros allow us to reflect on how the project went and what we should change or keep doing for the next project. We achieve this with a mix of silent reflection in a Google doc, Miro or MetroRetro followed by a discussion.
 
-Some projects yield assets that will be useful in future projects. We currently collect these on [Google Drive](https://drive.google.com/folderview?id=0B_rbDAen9prkS0N4MXRqaGo4bEE&usp=sharing). This collection should include perennial items like logos, fonts, and icons. These files should be prepared for reuse by others. This repository should not collect clutter that might never be used by the team again. 
+Rules of engagement during a retro are:
+1. Don’t make it personal, don’t take it personally
+2. Listen with an open mind
+3. Everyone’s experience is valid
 
-### Naming conventions
-How to name shared files is outlined in detail here: https://docs.google.com/document/d/1AZ_TrLkdWVnRT_fAxW-kFT3o2tDgMlg_f65AKKcrtJY/edit
+## Iterate & Impact Metrics
 
-## Contribute
+Continuously check-in on and track key metrics and action accordingly.
 
-New ideas occasionally spring up magically from the ether. We share these as a suggestion for future heartbeats via [build.webmaker.org/add](http://build.webmaker.org/add)
+Our design process is iterative. We iterate as we move from idea to production. We continue to iterate afterward, as the things we make prove to work well (or not) with users.
